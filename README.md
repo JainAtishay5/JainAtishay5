@@ -1,4 +1,9 @@
-## Hi there 👋
+# Hi, I'm Atishay Jain 
+
+- Branch: [Your Branch]
+- Year: [Your Year]
+
+I am currently exploring computer science and hope to learn programming, problem-solving, and how to build useful projects.
 
 <!--
 **JainAtishay5/JainAtishay5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
